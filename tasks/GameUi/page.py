@@ -107,14 +107,14 @@ page_exploration.link(button=G.I_EXPLORATION_GOTO_AREA_BOSS, destination=page_ar
 page_heian_kitan = Page(G.I_CHECK_HEIAN_KITAN)
 page_heian_kitan.link(button=G.I_CHECK_HEIAN_KITAN, destination=page_exploration)
 page_exploration.link(button=G.I_EXPLORATION_GOTO_HEIAN_KITAN, destination=page_heian_kitan)
+# 契灵之境 bondling fairyland
+page_bondling_fairyland = Page(BondlingFairylandAssets.I_BALL_AREA)
+page_bondling_fairyland.link(button=G.I_BONDLING_GOTO_EXPLORATION, destination=page_exploration)
+page_exploration.link(button=G.I_EXPLORATION_GOTO_BONDLING_FAIRYLAND, destination=page_bondling_fairyland)
 # 六道之门 six gates
 page_six_gates = Page(G.I_CHECK_SIX_GATES)
 page_six_gates.link(button=G.I_SIX_GATES_GOTO_EXPLORATION, destination=page_exploration)
 page_exploration.link(button=G.I_EXPLORATION_GOTO_SIX_GATES, destination=page_six_gates)
-# 契灵之境 bondling fairyland
-page_bondling_fairyland = Page(BondlingFairylandAssets.I_BALL_AREA)
-page_bondling_fairyland.link(button=G.I_BACK_YOLLOW, destination=page_exploration)
-page_exploration.link(button=G.I_EXPLORATION_GOTO_BONDLING_FAIRYLAND, destination=page_bondling_fairyland)
 # 英杰试炼 hero test
 page_hero_test = Page(G.I_CHECK_HERO_TEST)
 page_hero_test.link(button=G.I_BACK_YOLLOW, destination=page_exploration)

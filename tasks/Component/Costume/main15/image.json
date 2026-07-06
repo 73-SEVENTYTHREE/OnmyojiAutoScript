@@ -11,7 +11,7 @@
   {
     "itemName": "main_goto_exploration_15",
     "imageName": "main15_main_goto_exploration_15.png",
-    "roiFront": "590,190,30,50",
+    "roiFront": "597,188,30,50",
     "roiBack": "520,130,190,180",
     "method": "Template matching",
     "threshold": 0.55,
@@ -20,7 +20,7 @@
   {
     "itemName": "main_goto_summon_15",
     "imageName": "main15_main_goto_summon_15.png",
-    "roiFront": "960,204,28,45",
+    "roiFront": "960,190,35,58",
     "roiBack": "890,130,200,180",
     "method": "Template matching",
     "threshold": 0.55,
